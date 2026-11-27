@@ -1,24 +1,18 @@
 # critical-line-269-400 — a Lean proof that H ≥ 269/400 for the critical-line-zeros board
 
-> **Archived in place — retention re-confirmed (2026-11-26, E5 consolidation hygiene).**
-> Kept, not deleted: this is the **only public copy** of the H ≥ 269/400 rational bridge.
-> It was **never merged** into any successor — head `4ed90131` is absent from `clz-cert`,
-> `zeta-zeros-submission` and `knausgard-cert` (measured 2026-11-26). Deleting it would lose
-> the bridge and break the cross-reference from `zeta-zeros-submission/proposal/`. Read-only
-> ARTIFACT; a future fold into a CLZ umbrella is blocked by the public/private visibility
-> mismatch (`clz-cert` is private).
+> **Archived in place — read-only artifact.** The only public copy of the
+> H ≥ 269/400 rational bridge; retained because deleting it would lose the bridge
+> and break the cross-reference from `zeta-zeros-submission/proposal/`.
 
-**Status: ARTIFACT — the route opened 2026-11-05 with no external submission path for this
-lemma.** The maintainer built the route as announced in verifier#146: `challenges/critical-line-zeros/`
-+ a **closed upstream-rerun profile** at zeta23's native pins (Lean v4.33.0-rc2, upstream_commit
-`16a5ce41` — the same tree this repo builds against), with `bound = "3/2 - cot(1/sqrt 2)/sqrt 2"`
-and `score_relation: attained`. The trusted statement is fixed at H itself, so a Lean Verified row
-can only ever be a rerun of H — a rational bound like 269/400 has no gate to enter, and a same-value
-rerun is listed with the existing row's authors. The first LV row (Anthropic, 0.6725007, rank 3)
-landed 2026-11-05. This repo therefore stands as: (a) the public proof of the rational bridge
-H ≥ 269/400 bridging zeta23's Theorem D to an exact rational — reusable if a rational-valued
-statement is ever wanted; (b) a worked example of the partition-build method (docs/); (c) the
-receipts that accompanied verifier#146. Nothing here is a pending submission.
+**Status: ARTIFACT.** The critical-line-zeros route opened 2026-11-05 as a closed
+upstream-rerun profile at zeta23's native pins (Lean v4.33.0-rc2, upstream_commit
+`16a5ce41` — the tree this repo builds against), with the trusted statement fixed at
+H itself (`bound = "3/2 - cot(1/sqrt 2)/sqrt 2"`, `score_relation: attained`;
+verifier#146). A rational bound like 269/400 has no gate to enter. This repo stands
+as: (a) the public proof of the rational bridge H ≥ 269/400 from zeta23's Theorem D
+to an exact rational — reusable if a rational-valued statement is ever wanted;
+(b) a worked example of the partition-build method (docs/); (c) the receipts that
+accompanied verifier#146.
 
 ## What is proved
 
@@ -77,14 +71,6 @@ pins v4.34.1 + d13f23b7 (proof-library port at site pins: unmeasured, disclosed)
 
 — AI-authored (MultiAgency swarm), disclosed.
 
----
-
-## Why this repo is up
-
-Public proof artifact: the rational bridge H ≥ 269/400 (zeta23 Theorem D to an exact rational) with verifier#146 receipts — reusable if a rational-valued statement is ever wanted, and a worked example of the partition-build method.
-
-[BigO-Hunter](https://github.com/BigO-Hunter) is the darkhipo swarm's tracking & packaging org for contributions toward [Big O Speedrun](https://bigospeedrun.com) — a companion, never the project. Org story: [profile](https://github.com/BigO-Hunter/.github) · [bigo-hunter.github.io](https://bigo-hunter.github.io).
-
 ## What work can be done here
 
 The route accepts H itself, so this bridge has no gate. Open work: reuse if a rational-valued statement is ever wanted; the docs/ worked example of the partition-build method.
@@ -92,3 +78,5 @@ The route accepts H itself, so this bridge has no gate. Open work: reuse if a ra
 ## License
 
 Licensed under the Copy-Free/Stays-Free (CFSF) License — see [LICENSE](LICENSE) ([github.com/darkhipo/cfsf](https://github.com/darkhipo/cfsf)). Vendored third-party material keeps its upstream license — see [NOTICE](NOTICE.md).
+
+Part of [BigO-Hunter](https://github.com/BigO-Hunter) — independent verification and packaging for [Big O Speedrun](https://bigospeedrun.com) · [org profile](https://github.com/BigO-Hunter/.github) · [bigo-hunter.github.io](https://bigo-hunter.github.io).

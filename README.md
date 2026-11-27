@@ -1,5 +1,13 @@
 # critical-line-269-400 — a Lean proof that H ≥ 269/400 for the critical-line-zeros board
 
+> **Archived in place — retention re-confirmed (2026-11-26, E5 consolidation hygiene).**
+> Kept, not deleted: this is the **only public copy** of the H ≥ 269/400 rational bridge.
+> It was **never merged** into any successor — head `4ed90131` is absent from `clz-cert`,
+> `zeta-zeros-submission` and `knausgard-cert` (measured 2026-11-26). Deleting it would lose
+> the bridge and break the cross-reference from `zeta-zeros-submission/proposal/`. Read-only
+> ARTIFACT; a future fold into a CLZ umbrella is blocked by the public/private visibility
+> mismatch (`clz-cert` is private).
+
 **Status: ARTIFACT — the route opened 2026-11-05 with no external submission path for this
 lemma.** The maintainer built the route as announced in verifier#146: `challenges/critical-line-zeros/`
 + a **closed upstream-rerun profile** at zeta23's native pins (Lean v4.33.0-rc2, upstream_commit
